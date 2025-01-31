@@ -1,0 +1,259 @@
+{
+  "project_info": {
+    "project_number": "995642598549",
+    "firebase_url": "https://taxi-app-fedb3-default-rtdb.firebaseio.com",
+    "project_id": "taxi-app-fedb3",
+    "storage_bucket": "taxi-app-fedb3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:8a7983344abdd4453b279c",
+        "android_client_info": {
+          "package_name": "com.lymors.admintaxi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-vnlnr2gj0q7racql3ev1ns7for6mv5nt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lymors.admintaxi",
+            "certificate_hash": "caf31b9334529779f93d75da32de2c464eeb4b85"
+          }
+        },
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:2d9a17aea2a10c8e3b279c",
+        "android_client_info": {
+          "package_name": "com.lymors.samplestarterproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:440fa6f311ddaebe3b279c",
+        "android_client_info": {
+          "package_name": "com.pakdrive"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-uov21i4j7t9puf8e8k4o798bt3e3gttt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pakdrive",
+            "certificate_hash": "caf31b9334529779f93d75da32de2c464eeb4b85"
+          }
+        },
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:3c24c63861d60afe3b279c",
+        "android_client_info": {
+          "package_name": "com.romanticsticker.adminlovesticker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:bd82ebd775a72ce93b279c",
+        "android_client_info": {
+          "package_name": "com.romanticsticker.stickersforwhatsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:def1364e6c2aebc03b279c",
+        "android_client_info": {
+          "package_name": "com.tech.customerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:9cbac4863762c6603b279c",
+        "android_client_info": {
+          "package_name": "com.tech.driversapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995642598549:android:371d9f996d6625303b279c",
+        "android_client_info": {
+          "package_name": "com.tech.taxiadminapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

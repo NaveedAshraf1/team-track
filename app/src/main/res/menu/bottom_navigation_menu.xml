@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/Rides"
+        android:iconTint="@color/gray70"
+        android:icon="@drawable/baseline_calendar_month_24"
+        android:title="Schedule" />
+    <item
+        android:id="@+id/Customers"
+        android:icon="@drawable/ic_action_book"
+        android:title="Customers"  />
+    <item
+        android:id="@+id/Vehicles"
+        android:icon="@drawable/ic_fluent_vehicle_car_24_selector"
+        android:title="Vehicles" />
+
+    <item
+        android:id="@+id/dashboard"
+        android:icon="@drawable/baseline_dashboard_24"
+        android:title="Dashboard" />
+</menu>
