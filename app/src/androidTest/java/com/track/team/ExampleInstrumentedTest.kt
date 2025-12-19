@@ -1,4 +1,4 @@
-package com.lymors.samplestarterproject
+package com.track.team
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

@@ -3,12 +3,20 @@ plugins {
     alias(libs.plugins.jetbrains.kotlin.android)
     id("com.google.dagger.hilt.android")
     id("kotlin-kapt")
+    id("kotlin-parcelize")
     alias(libs.plugins.google.gms.google.services)
+    id ("com.google.firebase.crashlytics")
 }
 
 android {
-    namespace = "com.lymors.samplestarterproject"
+    namespace = "com.lymors.team"
     compileSdk = 35
+
+    packagingOptions {
+        exclude ("META-INF/DEPENDENCIES")
+        exclude ("META-INF/NOTICE")
+        exclude ("META-INF/LICENSE")
+    }
 
     buildFeatures {
         viewBinding =  true // Enable data binding
@@ -59,7 +67,17 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 
-    implementation (files("libs/mylib-debug.aar"))
+    // navigation
+    implementation(libs.androidx.navigation.fragment.ktx)
+    implementation(libs.androidx.navigation.ui.ktx)
+
+    // fragment
+    implementation(libs.androidx.fragment.ktx)
+
+    // crashlistics
+    implementation ("com.google.firebase:firebase-crashlytics-ktx:18.3.1")
+
+    implementation (files("libs/mylib-release.aar"))
     implementation( "androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
     implementation ("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
     implementation("com.google.dagger:hilt-android:2.48")
@@ -72,6 +90,10 @@ dependencies {
     // sdp ,  ssp
     implementation ("com.intuit.sdp:sdp-android:1.0.6")
     implementation ("com.intuit.ssp:ssp-android:1.0.6")
+
+    // for notification sending
+    // OAuth
+    implementation ("com.google.auth:google-auth-library-oauth2-http:1.19.0")
 }
 
 kapt {

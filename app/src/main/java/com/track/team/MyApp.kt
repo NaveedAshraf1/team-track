@@ -1,4 +1,4 @@
-package com.lymors.samplestarterproject
+package com.track.team
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp

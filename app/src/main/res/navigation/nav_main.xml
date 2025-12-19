@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.lymors.team.fragments.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/projectsFragment"
+        android:name="com.lymors.team.fragments.ProjectsFragment"
+        android:label="Projects"
+        tools:layout="@layout/fragment_projects" />
+
+    <fragment
+        android:id="@+id/tasksFragment"
+        android:name="com.lymors.team.fragments.TasksFragment"
+        android:label="Tasks"
+        tools:layout="@layout/fragment_tasks" />
+
+    <fragment
+        android:id="@+id/teamFragment"
+        android:name="com.track.team.fragments.TeamFragment"
+        android:label="Team"
+        tools:layout="@layout/fragment_team" />
+
+    <fragment
+        android:id="@+id/createProjectFragment"
+        android:name="com.track.team.fragments.CreateProjectFragment"
+        android:label="Create Project"
+        tools:layout="@layout/fragment_create_project" />
+
+</navigation>
