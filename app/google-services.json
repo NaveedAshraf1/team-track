@@ -1,42 +1,34 @@
 {
   "project_info": {
-    "project_number": "995642598549",
-    "firebase_url": "https://taxi-app-fedb3-default-rtdb.firebaseio.com",
-    "project_id": "taxi-app-fedb3",
-    "storage_bucket": "taxi-app-fedb3.appspot.com"
+    "project_number": "315467842614",
+    "firebase_url": "https://new-bahrain-default-rtdb.firebaseio.com",
+    "project_id": "new-bahrain",
+    "storage_bucket": "new-bahrain.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:8a7983344abdd4453b279c",
+        "mobilesdk_app_id": "1:315467842614:android:36d816b2bf065e55f4c497",
         "android_client_info": {
-          "package_name": "com.lymors.admintaxi"
+          "package_name": "com.example.lucky"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-vnlnr2gj0q7racql3ev1ns7for6mv5nt.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.lymors.admintaxi",
-            "certificate_hash": "caf31b9334529779f93d75da32de2c464eeb4b85"
-          }
-        },
-        {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
@@ -45,27 +37,27 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:2d9a17aea2a10c8e3b279c",
+        "mobilesdk_app_id": "1:315467842614:android:3d9f91b2b8d1eca8f4c497",
         "android_client_info": {
-          "package_name": "com.lymors.samplestarterproject"
+          "package_name": "com.example.marriage"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
@@ -74,35 +66,27 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:440fa6f311ddaebe3b279c",
+        "mobilesdk_app_id": "1:315467842614:android:72f371e890f38018f4c497",
         "android_client_info": {
-          "package_name": "com.pakdrive"
+          "package_name": "com.example.omantel"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-uov21i4j7t9puf8e8k4o798bt3e3gttt.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.pakdrive",
-            "certificate_hash": "caf31b9334529779f93d75da32de2c464eeb4b85"
-          }
-        },
-        {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
@@ -111,27 +95,27 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:3c24c63861d60afe3b279c",
+        "mobilesdk_app_id": "1:315467842614:android:aee351ba37400970f4c497",
         "android_client_info": {
-          "package_name": "com.romanticsticker.adminlovesticker"
+          "package_name": "com.finsa.emoney"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
@@ -140,27 +124,27 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:bd82ebd775a72ce93b279c",
+        "mobilesdk_app_id": "1:315467842614:android:f39fd662053f549cf4c497",
         "android_client_info": {
-          "package_name": "com.romanticsticker.stickersforwhatsapp"
+          "package_name": "com.lymors.eloan"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
@@ -169,27 +153,27 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:def1364e6c2aebc03b279c",
+        "mobilesdk_app_id": "1:315467842614:android:41f20ac6b7ac4960f4c497",
         "android_client_info": {
-          "package_name": "com.tech.customerapp"
+          "package_name": "com.track.team"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
@@ -198,56 +182,27 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:9cbac4863762c6603b279c",
+        "mobilesdk_app_id": "1:315467842614:android:674614d5bb0b2589f4c497",
         "android_client_info": {
-          "package_name": "com.tech.driversapp"
+          "package_name": "com.ultra.hd.movies"
         }
       },
       "oauth_client": [
         {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+          "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
+          "current_key": "AIzaSyCr5ds6FZccwUTqOAoOBb76-urhVvnIiVg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:995642598549:android:371d9f996d6625303b279c",
-        "android_client_info": {
-          "package_name": "com.tech.taxiadminapp"
-        }
-      },
-      "oauth_client": [
-        {
-          "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
-      "api_key": [
-        {
-          "current_key": "AIzaSyDrFY30IswHpcAQZVNH_tzS0qVjHaxDj2M"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "995642598549-2lqqp9mq9tu7r8m7805iooeo8lvj2c72.apps.googleusercontent.com",
+              "client_id": "315467842614-ufvkbjsj1q131b25alom42g43l1hulj4.apps.googleusercontent.com",
               "client_type": 3
             }
           ]

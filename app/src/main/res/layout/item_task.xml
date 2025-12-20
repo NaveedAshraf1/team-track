@@ -5,53 +5,166 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="4dp"
-    app:cardCornerRadius="8dp"
+    app:cardCornerRadius="12dp"
     app:cardElevation="2dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="12dp">
+        android:padding="16dp">
 
-        <TextView
-            android:id="@+id/taskTitle"
-            android:layout_width="wrap_content"
+        <!-- Row 1: Project and Assignee -->
+        <LinearLayout
+            android:id="@+id/task_top_row"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            android:textColor="@android:color/black"
-            tools:text="Task Title" />
+            android:orientation="horizontal">
 
-        <TextView
-            android:id="@+id/taskDescription"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="14sp"
-            android:layout_marginTop="4dp"
-            tools:text="Task description" />
+            <TextView
+                android:id="@+id/taskProjectName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceLabelLarge"
+                android:textColor="?attr/colorPrimary"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="Project: Alpha" />
 
+            <TextView
+                android:id="@+id/taskAssigneeName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:gravity="end"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="Assignee: Ali" />
+
+        </LinearLayout>
+
+        <!-- Row 1.5: Title and Priority -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:layout_marginTop="8dp"
-            android:gravity="center_vertical">
+            android:layout_marginTop="8dp">
 
             <TextView
-                android:id="@+id/taskAssignee"
+                android:id="@+id/taskTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textColor="?attr/colorOnSurface"
+                android:maxLines="2"
+                android:layout_gravity="center_vertical"
+                android:textStyle="bold"
+                android:ellipsize="end"
+                tools:text="App Development" />
+
+            <TextView
+                android:id="@+id/priorityChip"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:paddingStart="8dp"
+                android:layout_gravity="center_vertical"
+                android:paddingEnd="8dp"
+                android:layout_weight="1"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textColor="@color/gray"
+                tools:text="High" />
+
+            <FrameLayout
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp">
+
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/taskProgressIndicator"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:indicatorSize="36dp"
+                    app:trackThickness="3dp"
+                    android:layout_gravity="center"
+                    app:trackColor="?attr/colorSurfaceVariant"
+                    app:indicatorColor="?attr/colorPrimary"
+                    tools:progress="75" />
+
+                <TextView
+                    android:id="@+id/taskProgressText"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:textSize="@dimen/_7sdp"
+                    android:textAppearance="?attr/textAppearanceLabelSmall"
+                    android:textColor="@color/gray90"
+                    tools:text="75%" />
+            </FrameLayout>
+
+        </LinearLayout>
+
+        <!-- Task Description -->
+        <TextView
+            android:id="@+id/taskDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:maxLines="3"
+            android:ellipsize="end"
+            tools:text="This is the Task description.Here we will define it the detailed step by step instructions of the project." />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/milestonesRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_task_milestone" />
+
+        <!-- Row 2: Team Preview -->
+        <TextView
+            android:id="@+id/taskTeamPreview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:maxLines="1"
+            android:ellipsize="end"
+            tools:text="Team: Ali, Sara (+2)" />
+
+        <!-- Due Date and Created At -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:id="@+id/taskCreatedAt"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textSize="12sp"
-                tools:text="Assigned to: John" />
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="Created: Dec 20, 2025" />
 
             <TextView
                 android:id="@+id/taskDueDate"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:textSize="12sp"
-                tools:text="Due: 2025-01-01" />
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:gravity="end"
+                tools:text="Due: Dec 25, 2025" />
 
         </LinearLayout>
 

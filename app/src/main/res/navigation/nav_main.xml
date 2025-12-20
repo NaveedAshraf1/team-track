@@ -30,9 +30,13 @@
         tools:layout="@layout/fragment_team" />
 
     <fragment
-        android:id="@+id/createProjectFragment"
-        android:name="com.track.team.fragments.CreateProjectFragment"
-        android:label="Create Project"
-        tools:layout="@layout/fragment_create_project" />
+        android:id="@+id/projectDetailsFragment"
+        android:name="com.track.team.fragments.ProjectDetailsFragment"
+        android:label="Project Details"
+        tools:layout="@layout/fragment_project_details" />
+
+    <action
+        android:id="@+id/action_projectsFragment_to_projectDetailsFragment"
+        app:destination="@id/projectDetailsFragment" />
 
 </navigation>

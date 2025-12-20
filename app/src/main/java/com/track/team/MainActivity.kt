@@ -1,12 +1,16 @@
 package com.track.team
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.lymors.team.databinding.ActivityMainBinding
-import com.lymors.lycommons.extensions.ScreenExtensions.setupBottomNav
-import com.lymors.lycommons.utils.MyExtensions.viewBinding
-import com.lymors.team.fragments.*
+import com.track.team.auth.LoginActivity
+import com.track.team.databinding.ActivityMainBinding
+import com.track.team.fragments.ProjectsFragment
+import com.track.team.fragments.TasksFragment
 import com.track.team.fragments.TeamFragment
+import com.lymors.lycommons.extensions.ScreenExtensions.setupBottomNav
+import com.google.firebase.auth.FirebaseAuth
+import com.lymors.lycommons.utils.MyExtensions.viewBinding
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -15,11 +19,35 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        setContentView(binding.root)
+
+        val user = FirebaseAuth.getInstance().currentUser
+        if (user == null) {
+            startActivity(Intent(this, LoginActivity::class.java))
+            finish()
+            return
+        }
+
+        setupBottomNavigation()
+
+        // Handle tab selection from intent
+        val selectTab = intent.getIntExtra("SELECT_TAB", -1)
+        if (selectTab >= 0) {
+            binding.bottomNavigation.selectTabAt(selectTab)
+        }
+    }
+
+    private fun setupBottomNavigation() {
+        val fragmentsList = listOf(
+            ProjectsFragment(),
+            TasksFragment(),
+            TeamFragment()
+        )
 
         setupBottomNav(
-            binding.bottomBar,
+            binding.bottomNavigation,
             binding.frameLayout,
-            listOf(DashboardFragment(), ProjectsFragment(), TasksFragment(), TeamFragment(), ProfileFragment())
+            fragmentsList
         )
     }
 }

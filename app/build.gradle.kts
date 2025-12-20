@@ -9,7 +9,7 @@ plugins {
 }
 
 android {
-    namespace = "com.lymors.team"
+    namespace = "com.track.team"
     compileSdk = 35
 
     packagingOptions {
@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.lymors.samplestarterproject"
+        applicationId = "com.track.team"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -73,6 +73,9 @@ dependencies {
 
     // fragment
     implementation(libs.androidx.fragment.ktx)
+    
+    // swipe refresh layout
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
 
     // crashlistics
     implementation ("com.google.firebase:firebase-crashlytics-ktx:18.3.1")
@@ -94,6 +97,45 @@ dependencies {
     // for notification sending
     // OAuth
     implementation ("com.google.auth:google-auth-library-oauth2-http:1.19.0")
+
+    // Kotlin reflection (required by lycommons library)
+    implementation("org.jetbrains.kotlin:kotlin-reflect:1.9.24")
+
+    // DataStore for modern data persistence
+    implementation("androidx.datastore:datastore-preferences:1.0.0")
+
+    // WorkManager for background tasks
+    implementation("androidx.work:work-runtime-ktx:2.9.0")
+
+    // Glide for image loading
+    implementation("com.github.bumptech.glide:glide:4.16.0")
+    kapt("com.github.bumptech.glide:compiler:4.16.0")
+
+    // Gson for JSON parsing
+    implementation("com.google.code.gson:gson:2.10.1")
+
+    // ZXing for QR code generation
+    implementation("com.google.zxing:core:3.5.2")
+
+    // Google Sign-In
+    implementation("com.google.android.gms:play-services-auth:20.7.0")
+
+    // Location services
+    implementation("com.google.android.gms:play-services-location:21.0.1")
+    implementation("com.google.android.gms:play-services-maps:18.2.0")
+
+    // Retrofit for networking
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+
+    // ViewPager2 for media sliders
+    implementation("androidx.viewpager2:viewpager2:1.0.0")
+
+    // ExoPlayer for video playback
+    implementation("com.google.android.exoplayer:exoplayer:2.19.1")
+
+    // Firebase messaging
+    implementation("com.google.firebase:firebase-messaging-ktx:23.4.1")
 }
 
 kapt {

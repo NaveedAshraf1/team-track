@@ -1,28 +1,34 @@
 package com.track.team.fragments
 
 import android.os.Bundle
-import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.lymors.lycommons.data.viewmodels.FirestoreViewModel
 import com.lymors.lycommons.extensions.ScreenExtensions.showToast
-import com.lymors.team.databinding.FragmentTeamBinding
 import com.lymors.lycommons.extensions.ScreenExtensions.viewBinding
 import com.lymors.lycommons.utils.MyResult
 import com.lymors.lycommons.utils.Utils.setData
-import com.track.team.models.User
-import com.lymors.team.databinding.ItemUserBinding
+import com.track.team.databinding.FragmentTeamBinding
+import com.track.team.databinding.ItemUserBinding
+import com.track.team.objects.MyPaths
+import com.track.team.models.UserModel
+import android.util.Log
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
+import javax.inject.Inject
 
 @AndroidEntryPoint
 class TeamFragment : Fragment() {
 
-    private val firestoreViewModel: FirestoreViewModel by viewModels()
+
+    @Inject
+    lateinit var firestoreViewModel: FirestoreViewModel
     private val binding by viewBinding(FragmentTeamBinding::inflate)
 
     override fun onCreateView(
@@ -35,25 +41,26 @@ class TeamFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        (requireActivity() as AppCompatActivity).setSupportActionBar(binding.toolbar)
+
         setupRecyclerView()
 
         lifecycleScope.launch {
-            firestoreViewModel.collectAnyModels("users", User::class.java).collect { result ->
-                if (result is MyResult.Success) {
-                    binding.teamRecyclerView.setData(result.data, ItemUserBinding::inflate) { b, item, _ ->
+            firestoreViewModel.collectAnyModels(MyPaths.usersPath, UserModel::class.java).collect { result ->
+                result.whenSuccess { users ->
+                    binding.teamRecyclerView.setData(users, ItemUserBinding::inflate) { b, item, _ ->
                         b.userName.text = item.name
                         b.userEmail.text = item.email
-                        b.userRole.text = "Role: ${item.role.capitalize()}"
                         b.root.setOnClickListener {
                             // TODO: Navigate to user details
                         }
                     }
                 }
+                result.whenError {
+                    showToast(it.message.toString())
+                    Log.i("TeamFragment", "loadUsers: ${it.message.toString()}")
+                }
             }
-        }
-
-        binding.inviteMemberFab.setOnClickListener {
-           showToast( "Invite new member")
         }
     }
 

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Milestone Title -->
+        <TextView
+            android:id="@+id/milestoneTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/on_surface"
+            android:layout_marginBottom="4dp"
+            tools:text="Milestone Title" />
+
+        <!-- Milestone Description -->
+        <TextView
+            android:id="@+id/milestoneDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/on_surface"
+            android:layout_marginBottom="8dp"
+            tools:text="Milestone description goes here..." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/milestoneProgress"
+                android:layout_width="0dp"
+                android:layout_height="8dp"
+                android:layout_weight="1"
+                app:trackThickness="8dp"
+                app:trackCornerRadius="6dp"
+                android:max="100"
+                tools:progress="60" />
+
+            <TextView
+                android:id="@+id/milestoneProgressText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:textSize="12sp"
+                android:textColor="@color/on_surface"
+                tools:text="60%" />
+
+        </LinearLayout>
+
+        <!-- Status and Due Date Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/milestoneStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:text="UPCOMING"
+                app:chipBackgroundColor="@color/primary" />
+
+            <TextView
+                android:id="@+id/milestoneDueDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="14sp"
+                android:textColor="@color/on_surface"
+                android:text="Due: Dec 31, 2024" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/milestoneAssignee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="12sp"
+            android:textColor="@color/on_surface"
+            tools:text="Assignee: Ali" />
+
+        <TextView
+            android:id="@+id/milestoneCreatedInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textSize="12sp"
+            android:textColor="@color/on_surface"
+            tools:text="Created: Dec 01, 2025 • By: Sara" />
+
+        <TextView
+            android:id="@+id/milestoneCompletedInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textSize="12sp"
+            android:textColor="@color/on_surface"
+            tools:text="Completed: Dec 10, 2025" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

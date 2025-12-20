@@ -1,13 +1,76 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="oxango">#EC4343</color>
-    <color name="orange_button">#EC7943</color>
-    <color name="cement">#999999</color>
-    <color name="grey">#707070</color>
-    <color name="light_grey">#F2F2F2</color>
-    <color name="dark_grey">#525252</color>
-<!--    transparent-->
-    <color name="transparent">#00000000</color>
+    <!-- Material Design 3 Light Theme Colors -->
+    <!-- Primary -->
+    <color name="md_theme_light_primary">#006493</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#CAE6FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#001E30</color>
+    
+    <!-- Secondary -->
+    <color name="md_theme_light_secondary">#50607A</color>
+    <color name="gray">#5F6062</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#D8E4F8</color>
+    <color name="md_theme_light_onSecondaryContainer">#0C1D35</color>
+    
+    <!-- Tertiary -->
+    <color name="md_theme_light_tertiary">#65587B</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#ECDCFF</color>
+    <color name="md_theme_light_onTertiaryContainer">#201634</color>
+    
+    <!-- Error -->
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    
+    <!-- Background -->
+    <color name="md_theme_light_background">#FDFBFF</color>
+    <color name="md_theme_light_onBackground">#1A1B1E</color>
+    <color name="md_theme_light_surface">#FDFBFF</color>
+    <color name="md_theme_light_onSurface">#1A1B1E</color>
+    <color name="md_theme_light_surfaceVariant">#DDE3EA</color>
+    <color name="md_theme_light_onSurfaceVariant">#41474D</color>
+    
+    <!-- Outline -->
+    <color name="md_theme_light_outline">#71787E</color>
+    <color name="md_theme_light_outlineVariant">#C1C7CE</color>
+    
+    <!-- Task Status Colors -->
+    <color name="task_todo">#9E9E9E</color>
+    <color name="task_in_progress">#2196F3</color>
+    <color name="task_done">#4CAF50</color>
+    <color name="task_overdue">#F44336</color>
+    
+    <!-- Priority Colors -->
+    <color name="priority_low">#4CAF50</color>
+    <color name="priority_medium">#FF9800</color>
+    <color name="priority_high">#F44336</color>
+    <color name="priority_critical">#B71C1C</color>
+    
+    <!-- Role Colors -->
+    <color name="role_admin">#9C27B0</color>
+    <color name="role_manager">#2196F3</color>
+    <color name="role_member">#757575</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="primary">@color/md_theme_light_primary</color>
+    <color name="primary_dark">@color/md_theme_light_primary</color>
+    <color name="secondary">@color/md_theme_light_secondary</color>
+    <color name="accent">@color/md_theme_light_tertiary</color>
+    <color name="background">@color/md_theme_light_background</color>
+    <color name="surface">@color/md_theme_light_surface</color>
+    <color name="error">@color/md_theme_light_error</color>
+    <color name="on_primary">@color/md_theme_light_onPrimary</color>
+    <color name="on_secondary">@color/md_theme_light_onSecondary</color>
+    <color name="on_background">@color/md_theme_light_onBackground</color>
+    <color name="on_surface">@color/md_theme_light_onSurface</color>
+    <color name="on_error">@color/md_theme_light_onError</color>
+    <color name="text_primary">@color/md_theme_light_onBackground</color>
+    <color name="text_secondary">@color/md_theme_light_onSurfaceVariant</color>
+    <color name="divider">@color/md_theme_light_outlineVariant</color>
+    <color name="oxango">@color/md_theme_light_error</color>
+    <color name="orange_button">@color/md_theme_light_secondary</color>
 </resources>
