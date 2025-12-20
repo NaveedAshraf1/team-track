@@ -1,7 +1,6 @@
 package com.track.team.models
 
 
-
 data class TaskModel(
     var key: String = "",
     var title: String = "",
